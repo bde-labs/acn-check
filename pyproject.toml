@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acn-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+description = "Check one saved Australian Company Number offline."
+keywords = ["acn", "company-number", "check-digit", "australia", "identifier"]
+
+[project.scripts]
+acn-check = "acn_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/acn-check"
+Issues = "https://github.com/bde-labs/acn-check/issues"
+
+[tool.setuptools]
+packages = ["acn_check"]
